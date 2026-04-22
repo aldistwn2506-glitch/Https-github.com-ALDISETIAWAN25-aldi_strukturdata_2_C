@@ -1,0 +1,1 @@
+# Https-github.com-ALDISETIAWAN25-aldi_strukturdata_2_C
